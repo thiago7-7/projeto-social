@@ -49,5 +49,25 @@ section#telefone{
 
     }
 
+    section#redes-sociais img {
+        width: 50px;
+        border-radius: 50%;
+        margin: 10px;
+        box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.733) ;
+        box-sizing: border-box;
+       
+    }
+
+    section#redes-sociais {
+        text-align: right;
+    }
+
+    section#redes-sociais img:hover{
+        border: solid 2px rgba(255, 255, 255, 0.637);
+        transform: translate(-3px, -3px);
+        box-shadow: 4px 10px 10px rgba(0, 0, 0, 0.733) ;
+        transition: transform .5s;
+
+    }
 
 
